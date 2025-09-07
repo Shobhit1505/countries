@@ -1,0 +1,10 @@
+.countryError{
+    background-color: black;
+    color: rgb(147, 5, 5);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 680px;
+    width: 1530px;
+    margin: auto ;
+}
